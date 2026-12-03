@@ -17,22 +17,10 @@ void gcd_triple() {
     (void)g;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void midpoint_value() {
     int a = 14, b = 30;
     int mid = (a + b) / 2;
     (void)mid;
-}
-
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
 }
 
 void fibonacci_sum() {
@@ -48,17 +36,19 @@ void fibonacci_sum() {
 }
 
 extern "C" int sable_summit();
-extern "C" void hidden_boulder();
-extern "C" void gentle_grove();
+extern "C" void gentle_prism();
+extern "C" void serene_kite();
+extern "C" void radiant_ember();
+extern "C" void swift_prism();
 
 int main() {
     balanced_sum();
     gcd_triple();
-    sum_squares();
     midpoint_value();
-    count_down();
     fibonacci_sum();
-    hidden_boulder();
-    gentle_grove();
+    gentle_prism();
+    serene_kite();
+    radiant_ember();
+    swift_prism();
     return sable_summit();
 }
