@@ -29,16 +29,36 @@ void midpoint_value() {
     (void)mid;
 }
 
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int sable_summit();
-extern "C" void brisk_hollow();
-extern "C" void verdant_vale();
+extern "C" void hidden_boulder();
+extern "C" void gentle_grove();
 
 int main() {
     balanced_sum();
     gcd_triple();
     sum_squares();
     midpoint_value();
-    brisk_hollow();
-    verdant_vale();
+    count_down();
+    fibonacci_sum();
+    hidden_boulder();
+    gentle_grove();
     return sable_summit();
 }
